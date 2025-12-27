@@ -1,0 +1,17 @@
+{
+  "scan_info": {
+    "target": "192.168.0.1",
+    "target_ip": "192.168.0.1",
+    "timestamp": "2025-12-27 16:11:33",
+    "total_services": 1
+  },
+  "services": [
+    {
+      "port": 80,
+      "service": "http",
+      "version": "HTTP/1.1",
+      "banner": "HTTP/1.1 400 Page not found",
+      "ssl": false
+    }
+  ]
+}
